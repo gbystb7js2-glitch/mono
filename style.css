@@ -1,0 +1,638 @@
+@import url(‘https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap’);
+
+body {
+font-family: ‘DM Sans’, sans-serif;
+background-color: #f7f5f0;
+color: #292724;
+}
+
+h1, h2, h3 {
+font-family: ‘Playfair Display’, serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7f4;
+    color: #222;
+}
+
+/* Шапка сайта */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: white;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+}
+
+/* Главный экран */
+
+.hero {
+    position: relative;
+    min-height: 620px;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #d8c9b8;
+    text-align: left;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(30, 25, 22, 0.45),
+        transparent 75%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 45%;
+    padding: 60px;
+    color: white;
+}
+
+.hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+
+.hero img {
+    width: 55%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 16px 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #777;
+}
+
+/* Каталог */
+
+#catalog {
+    padding: 80px 8%;
+}
+
+#catalog h2,
+#cart h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 45px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 20px 0 10px;
+}
+
+.product p {
+    margin-bottom: 15px;
+}
+
+/* Корзина */
+
+#cart {
+    padding: 70px 8%;
+    background: white;
+    text-align: center;
+}
+
+#cart-items {
+    margin-bottom: 25px;
+}
+
+#total {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Адаптация для телефона */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
+/* Красивое оформление товаров */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 30px 5%;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    font-size: 20px;
+    margin-top: 15px;
+}
+/* Шапка магазина MONO */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 7%;
+    background: #fff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #242424;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a18b72;
+}
+header {
+padding: 25px 7%;
+background: #fff;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+nav {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 45px;
+}
+
+nav a {
+text-decoration: none;
+color: #292724;
+font-size: 15px;
+letter-spacing: 1px;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: #a18b72;
+}
+/* Страница авторизации MONO */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+    background: #f5f2ec;
+    font-family: Arial, sans-serif;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 48px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.auth-logo {
+    display: block;
+    margin-bottom: 36px;
+    color: #292724;
+    text-align: center;
+    text-decoration: none;
+    font: 500 36px Georgia, serif;
+    letter-spacing: 7px;
+}
+
+.auth-container h1 {
+    margin-bottom: 10px;
+    text-align: center;
+    font: 500 32px Georgia, serif;
+}
+
+.auth-container > p {
+    margin-bottom: 30px;
+    color: #777;
+    text-align: center;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-container label {
+    color: #555;
+    font-size: 13px;
+}
+
+.auth-container input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #d8d1c7;
+    background: #fff;
+    font: inherit;
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 8px;
+}
+
+.auth-switch {
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+.auth-switch a {
+    color: #292724;
+}
+/* Главный баннер MONO */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    background: #e9e1d7;
+    padding: 0 7%;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    width: 45%;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-subtitle {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: #777067;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 88px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin: 15px 0;
+    color: #29231f;
+}
+
+.hero-description {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #29231f;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero img {
+    width: 50%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+}
+/* POPULAR CATEGORIES MONO */
+
+.popular-categories {
+    padding: 65px 7%;
+    background: #f8f5f0;
+}
+
+.popular-categories h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    color: #29231f;
+    margin-bottom: 35px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    display: block;
+    overflow: hidden;
+    text-decoration: none;
+    color: #29231f;
+    background: #e9e1d7;
+    border-radius: 5px;
+}
+
+.category-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.04);
+}
+
+.category-title {
+    padding: 17px 20px;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+/* MONO — PROBLEM & SOLUTION */
+
+.mono-mission {
+    padding: 85px 7%;
+    background: #f3ede5;
+    color: #30251f;
+}
+
+.mission-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.mission-heading > p {
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.mission-heading h2 {
+    font: 400 42px Georgia, serif;
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.mission-heading span {
+    color: #81756b;
+    font-size: 15px;
+}
+
+.problem-solution {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.problem-card,
+.solution-card {
+    background: #faf7f2;
+    padding: 35px;
+    border-radius: 18px;
+    min-height: 260px;
+}
+
+.problem-card h3,
+.solution-card h3 {
+    font: 400 30px Georgia, serif;
+    margin-top: 0;
+}
+
+.problem-card ul,
+.solution-card ul {
+    padding-left: 20px;
+    line-height: 1.9;
+    color: #62574e;
+}
+
+.mission-arrow {
+    text-align: center;
+    font-size: 35px;
+}
+
+.benefits-heading {
+    text-align: center;
+    font: 400 36px Georgia, serif;
+    margin: 65px 0 35px;
+}
+
+.mono-benefits {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    text-align: center;
+}
+
+.mono-benefits > div {
+    font-size: 32px;
+    border-right: 1px solid #d8cbbd;
+}
+
+.mono-benefits > div:last-child {
+    border: none;
+}
+
+.mono-benefits p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* Расстояние между заголовками и текстом */
+
+.problem-card h3,
+.solution-card h3 {
+    margin-bottom: 28px;
+}
+
+.problem-card ul,
+.solution-card ul {
+    margin-top: 0;
+    line-height: 2;
+}
+/* Баннер MONO на всю ширину */
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 620px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.hero::before {
+    z-index: 1;
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 45%;
+    color: #ffffff;
+}
+/* Раздел О нас */
+.about-section {
+    padding: 100px 10%;
+    background: #e9e3d9;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.about-subtitle {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: #777;
+}
+
+.about-content h2 {
+    font: 40px Georgia, serif;
+    margin: 20px 0;
+    color: #292724;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}

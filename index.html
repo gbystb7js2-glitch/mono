@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONO — Интернет-магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MONO.</h1>
+        <nav>
+            <a href="#">Главная</a>
+            <a href="#catalog">Каталог</a>
+            <a href="#">О нас</a>
+            <a href="#cart">Корзина 🛒</a>
+        </nav>
+    </header>
+
+    
+   <section class="hero">
+    <div class="hero-content">
+        <p class="hero-subtitle">FASHION STORE</p>
+        <h1>MONO.</h1>
+        <p class="hero-description">YOUR STYLE, YOUR STORY</p>
+
+        <a href="#catalog" class="hero-button">
+            Смотреть коллекцию →
+        </a>
+    </div>
+
+    <img src="images/milk-hijab-banner.png" alt="Коллекция MONO">
+</section>
+ <section class="popular-categories">
+    <h2>Популярные категории</h2>
+
+    <div class="categories-grid">
+
+        <a href="#catalog" class="category-card">
+            <img src="images/monomodel.PNG" alt="Одежда">
+            <div class="category-title">Одежда →</div>
+        </a>
+
+        <a href="#catalog" class="category-card">
+            <img src="images/IMG_2475.AVIF" alt="Сумки">
+            <div class="category-title">Сумки →</div>
+        </a>
+
+        <a href="#catalog" class="category-card">
+            <img src="images/IMG_2476.WEBP" alt="Обувь">
+            <div class="category-title">Обувь →</div>
+        </a>
+
+    </div>
+</section>
+<section class="mono-mission">
+
+    <div class="mission-heading">
+        <p>MONO — MODEST FASHION</p>
+        <h2>Стильная и скромная одежда<br>без лишних поисков</h2>
+        <span>Мы понимаем ваши сложности и предлагаем удобное решение.</span>
+    </div>
+
+    <div class="problem-solution">
+
+        <div class="problem-card">
+            <h3>Проблема</h3>
+            <ul>
+                <li>Сложно найти современную скромную одежду.</li>
+                <li>Много времени уходит на подбор сочетающихся вещей.</li>
+                <li>Не всегда понятно, как вещь будет выглядеть в образе.</li>
+                <li>Трудно найти всё необходимое в одном месте.</li>
+            </ul>
+        </div>
+
+        <div class="mission-arrow">→</div>
+
+        <div class="solution-card">
+            <h3>Решение — MONO</h3>
+            <ul>
+                <li>Подбор одежды в стиле Modest Fashion.</li>
+                <li>Готовые образы и комплекты.</li>
+                <li>Подробные характеристики товаров.</li>
+                <li>Одежда, хиджабы, обувь и аксессуары в одном магазине.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <h2 class="benefits-heading">Что вы получите с MONO?</h2>
+
+    <div class="mono-benefits">
+        <div>✧<p>Скромные коллекции</p></div>
+        <div>◇<p>Готовые образы</p></div>
+        <div>⌕<p>Удобный поиск</p></div>
+        <div>♡<p>Продуманный выбор</p></div>
+        <div>→<p>Удобные покупки</p></div>
+    </div>
+
+</section>
+<section class="style-banner">
+    <div class="style-banner-content">
+        <h2>Подберём образ для тебя</h2>
+        <p>Найди вещи, которые подчеркнут твой стиль</p>
+        <a href="#catalog">Подобрать товары</a>
+    </div>
+</section>
+<section class="ready-looks">
+    <h2>Готовые образы</h2>
+    <p>Сочетания, которые уже подобраны для тебя</p>
+
+    <div class="looks-grid">
+        <div class="look-card">
+            <img src="images/blue-coat.png
+            F" alt="Образ с жакетом">
+            <h3>Элегантная классика</h3>
+            <a href="#catalog">Смотреть товары →</a>
+        </div>
+
+        <div class="look-card">
+            <img src="images/IMG_2475.AVIF" alt="Образ с сумкой">
+            <h3>Минимализм на каждый день</h3>
+            <a href="#catalog">Смотреть товары →</a>
+        </div>
+
+        <div class="look-card">
+            <img src="images/IMG_2476.WEBP" alt="Образ с обувью">
+            <h3>Завершённый образ</h3>
+            <a href="#catalog">Смотреть товары →</a>
+        </div>
+    </div>
+</section><section id="catalog">
+    <h2>Наши товары</h2>
+<input
+    type="text"
+    id="search"
+    placeholder="Поиск товаров..."
+>
+   
+
+    <div class="categories">
+        <button onclick="filterProducts('all')">Все</button>
+        <button onclick="filterProducts('clothes')">Одежда</button>
+        <button onclick="filterProducts('bags')">Сумки</button>
+        <button onclick="filterProducts('shoes')">Обувь</button>
+    </div>
+
+    <div class="products" id="products"></div>
+</section>
+<section id="about" class="about-section">
+    <div class="about-content">
+        <p class="about-subtitle">ABOUT MONO</p>
+        <h2>О нас</h2>
+        <p>
+            MONO — пространство элегантности и минимализма.
+            Мы выбираем одежду, в которой сочетаются комфорт,
+            сдержанность и современный стиль.
+        </p>
+        <p>
+            Наша философия — выглядеть красиво, оставаясь верной себе.
+        </p>
+    </div>
+</section>
+    <section id="cart">
+        <h2>Корзина</h2>
+        <div id="cart-items"></div>
+        <p id="total">Итого: 0 ₽</p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
